@@ -1,0 +1,3868 @@
+{
+  "metainfo": {
+    "sha1_name": "息壤",
+    "pages_amount": 39,
+    "text_blocks_amount": 329,
+    "tables_amount": 0,
+    "pictures_amount": 49,
+    "equations_amount": 0,
+    "footnotes_amount": 0
+  },
+  "content": [
+    {
+      "page": 1,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 0
+        },
+        {
+          "text": "天翼云息壤+DeepSeek应知应会 重点知识串讲",
+          "type": "section_header",
+          "text_id": 0
+        },
+        {
+          "text": "天翼云科技有限公司",
+          "type": "text",
+          "text_id": 1
+        },
+        {
+          "text": "2025 年 6 月",
+          "type": "text",
+          "text_id": 2
+        },
+        {
+          "type": "picture",
+          "picture_id": 1
+        }
+      ],
+      "page_dimensions": {
+        "l": 207.43960571289062,
+        "t": 612.9082336425781,
+        "r": 391.4291076660156,
+        "b": 559.5692749023438,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 2,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 2
+        },
+        {
+          "text": "第一部分：基础知识能力提升模块 一、息壤第一科技",
+          "type": "section_header",
+          "text_id": 3
+        },
+        {
+          "type": "picture",
+          "picture_id": 3
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 4
+        },
+        {
+          "text": "1.天翼云息壤基于'五位一体'智算云能力体系，打造统一 的智算品牌和产品能力，实现算网调度、训练推理、国产化 技术架构、资源管理四个层面的技术一体化核心竞争力，构 建领先开放的'息壤'一体化智算服务平台能力。",
+          "type": "text",
+          "text_id": 5
+        },
+        {
+          "text": "2.天翼云息壤五位一体包含： IAAS、 PAAS、 SAAS、 DAAS、 MAAS， 实现算力'连起来'、'调起来'、'用起来'。",
+          "type": "text",
+          "text_id": 6
+        },
+        {
+          "text": "3.中国电信息壤平台能广泛接入跨域、多方、异构算力，通 过算力插件、算力网关、算间网络三大技术，让算力连起来； 借助算网融合调度、异构算力封装、算力度量等技术，让算 力调起来；息壤还提供算力加速、训推、应用托管、息壤科 研助手等服务，让算力用起来。",
+          "type": "text",
+          "text_id": 7
+        },
+        {
+          "text": "4.天翼云息壤一体化智算服务平台，凭借其算力加速、训练 推理及算网调度三大核心技术的深度融合与一体化优势，构 建了业界领先的开放型一体化智能计算服务平台。",
+          "type": "text",
+          "text_id": 8
+        },
+        {
+          "text": "5.天翼云息壤平台包括核心产品：算力互联调度平台、科研 助手、一站式智算服务平台、智算一体机。",
+          "type": "text",
+          "text_id": 9
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.72447204589844,
+        "t": 793.5444412231445,
+        "r": 199.96644592285156,
+        "b": 764.3029556274414,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 3,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 4
+        },
+        {
+          "text": "6.息壤适用于调度运营-分散算力管理、全链路功能支撑-一 站式训推服务、敏捷开发-弹性租用资源和创新体验-部署调 用AI应用等应用场景。",
+          "type": "list_item",
+          "text_id": 10,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.天翼云息壤一体化智算服务平台服务模式灵活、全链路训 推平台、充沛的资源能力和领先的算力调度技术等优势。",
+          "type": "list_item",
+          "text_id": 11,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "8.天翼云息壤包含按需卡时、按需tokens和包周期等计费 方式。",
+          "type": "list_item",
+          "text_id": 12,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "9.天翼云息壤平台定位为整合算力、模型、应用能力，提供 从基础设施到上层应用的全程服务。",
+          "type": "list_item",
+          "text_id": 13,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "10.天翼云息壤解决的行业需求及痛点：",
+          "type": "list_item",
+          "text_id": 14,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）算力建设，算力资源贵，训练耗时长；硬件+软件故障， 稳定性差；人力+成本投入大，平台建设难。",
+          "type": "list_item",
+          "text_id": 15,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）模型训练推理，训练部署工程复杂；训练效率低；训 推稳定性差。",
+          "type": "list_item",
+          "text_id": 16,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）算力调度，找算力难，供需匹配失衡；调算力难，应 用调度低效；用算力难，应用迁移困难。",
+          "type": "list_item",
+          "text_id": 17,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "11.息壤互联调度平台，实现业务负载的自动平衡，应对突 发流量或高并发场景，提升资源利用率，在互联网高并发业 务、政务云与智慧城市、金融行业、医疗健康和工业互联网 等行业应用前景广阔。",
+          "type": "list_item",
+          "text_id": 18,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "12.天翼云息壤基于中国电信全国分布式云架构，整合中心",
+          "type": "list_item",
+          "text_id": 19,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 0,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.70764923095703,
+        "t": 793.5574684143066,
+        "r": 199.95632934570312,
+        "b": 764.2135620117188,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 4,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 5
+        },
+        {
+          "text": "云、边缘云（如5G MEC 节点），实现资源智能调度，满足 低延迟、高可靠、高并发等需求。",
+          "type": "text",
+          "text_id": 20
+        },
+        {
+          "text": "13.天翼云息壤互联调度平台具备弹性资源调度能力，支持 秒级扩容与自动负载均衡，应对电商大促、政务高峰等突发 流量场景，资源利用率提升30%+。",
+          "type": "text",
+          "text_id": 21
+        },
+        {
+          "text": "14.通过息壤平台统一纳管公有云、私有云及第三方云资源， 构建智能化混合云管理中枢，助力企业实现资源弹性调度、 成本优化管控、安全合规一体化的混合云战略，全面提升跨 云协同效率与业务连续性保障能力。",
+          "type": "text",
+          "text_id": 22
+        },
+        {
+          "text": "15.天翼云息壤持续提供行业专属解决方案，在政务、央国 企、科研教育行业广泛应用。",
+          "type": "text",
+          "text_id": 23
+        },
+        {
+          "text": "16.天翼云息壤与5G+边缘计算融合， 结合中国电信5G专网， 为工业互联网、智慧园区提供'边缘+中心云'协同调度。",
+          "type": "text",
+          "text_id": 24
+        },
+        {
+          "text": "17.天翼云息壤以绿色节能技术为导向，引入AI能耗优化算 法与液冷数据中心，响应'东数西算'政策，降低PUE至1.2 以下。",
+          "type": "text",
+          "text_id": 25
+        },
+        {
+          "text": "18.天翼云息壤不断持续加强生态合作，与火山引擎、硅基 流动等AI应用厂商合作，提供'息壤+行业应用'一站式方 案。",
+          "type": "text",
+          "text_id": 26
+        },
+        {
+          "text": "19.天翼云息壤持续打造安全合规优势，通过等保2.0、数据 主权隔离，满足金融、央企等对安全的高要求。",
+          "type": "text",
+          "text_id": 27
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.73331451416016,
+        "t": 793.5379791259766,
+        "r": 199.9390106201172,
+        "b": 764.1745529174805,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 5,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 6
+        },
+        {
+          "text": "20.天翼云息壤以算力网络化为未来方向，探索算力交易模 式，通过息壤调度西部过剩算力（如内蒙古节点）支援东部 需求，参与国家'东数西算'工程。",
+          "type": "text",
+          "text_id": 28
+        },
+        {
+          "text": "21.天翼云息壤超前布局4+4+31+X+O 算力基础设施，打造多 个万卡级资源池，提供多样化的算力形态与算力资源，满足 企业在大模型训练、推理等场景中的多样化需求。",
+          "type": "text",
+          "text_id": 29
+        },
+        {
+          "text": "22.天翼云息壤具备领先的算力调度技术，构建'算数协同' 机制，实现跨厂商、跨区域的数据高效调度，保障'数随算 走'的算数协同能力；突破算网融合调度瓶颈，采用融合多 维要素的层级分治映射算法，实现算网资源的高效统筹与动 态调度。",
+          "type": "text",
+          "text_id": 30
+        },
+        {
+          "text": "23.天翼云息壤平台在架构层面引入Triless 架构，借鉴云 原生Serverless 思想，实现算力服务与资源无关、平台服 务与框架无关、应用开发与工具无关的高度解耦能力，显著 提升平台灵活性与扩展性，其背后依托多项自研技术作为支 撑。",
+          "type": "text",
+          "text_id": 31
+        },
+        {
+          "text": "24.天翼云息壤已实现多方、跨域、异构算力的广泛接入， 自建及调度智算算力规模达 67 EFlops，平台可根据用户应 用场景对时延、性能、成本等要求，智能匹配最优节点资源， 实现算力'连起来、调起来、用起来'的目标。",
+          "type": "text",
+          "text_id": 32
+        },
+        {
+          "text": "25.天翼云息壤自研异构训练推理框架，支持对模型和代码",
+          "type": "text",
+          "text_id": 33
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.79972839355469,
+        "t": 793.5300712585449,
+        "r": 199.95941162109375,
+        "b": 764.2283096313477,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 6,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 7
+        },
+        {
+          "text": "进行自动适配与转化，实现'一次开发、多框架运行'的框 架无关体验；目前已完成120多个优质模型的国产算力深度 适配，推动AI算力国产化落地。",
+          "type": "text",
+          "text_id": 34
+        },
+        {
+          "text": "26.天翼云息壤对AI开发全流程工具链进行抽象封装，提供 可编排、预集成的流水线服务，为用户提供开箱即用的AI 开发环境。",
+          "type": "text",
+          "text_id": 35
+        },
+        {
+          "text": "27.天翼云正以国家云的责任担当，携手产业链伙伴，以'息 壤'为纽带，提供人工智能基础设施化服务，让算力如水、 智能如电，为千行百业铺设智能化转型的基石。",
+          "type": "text",
+          "text_id": 36
+        },
+        {
+          "text": "二、人工智能发展全景",
+          "type": "section_header",
+          "text_id": 37
+        },
+        {
+          "text": "1.人工智能技术浪潮回顾",
+          "type": "section_header",
+          "text_id": 38
+        },
+        {
+          "text": "（1）第一次浪潮（1956-1976）符号主义与逻辑推理，达 特茅斯会议、图灵测试、一阶逻辑归纳。",
+          "type": "list_item",
+          "text_id": 39,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 1,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）第二次浪潮（1976-2006）专家系统与早期机器学习， 产业化萌芽。",
+          "type": "list_item",
+          "text_id": 40,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 1,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）第三次浪潮（2006-2022）深度学习元年，CNN、RNN、 LSTM、GAN 等架构奠定 AI 核心技术。",
+          "type": "list_item",
+          "text_id": 41,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 1,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）第四次浪潮",
+          "type": "section_header",
+          "text_id": 42
+        },
+        {
+          "text": "1.0 阶段（2022-2024）：AIGC 兴起，开创智能内容生 产时代。2.0阶段（2024-2027）：向通用人工智能（AGI） 迈进。",
+          "type": "list_item",
+          "text_id": 43,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.71297454833984,
+        "t": 793.6470680236816,
+        "r": 199.98141479492188,
+        "b": 764.2357559204102,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 7,
+      "content": [
+        {
+          "text": "2.前沿 AI 技术能力体系：基础模型与定制化能力",
+          "type": "list_item",
+          "text_id": 44,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）高效微调：2025年流行的LoRA、QLoRA等轻量化微调 方案，使企业客户在数小时内完成专用领域模型定制。",
+          "type": "list_item",
+          "text_id": 45,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2） 链式思维与可解释性： 集成链式提 （Chain-of-Thought） 、 自我纠错模块，提供逐步推理路径，同时支持可视化决策树 和特征贡献度展示。",
+          "type": "list_item",
+          "text_id": 46,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）RAG 检索增强生成：融合知识库检索与生成式模型，支 持多源异构数据接入，全量文档级实时检索。",
+          "type": "list_item",
+          "text_id": 47,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）MoE：全称Mixture of Experts，即混合专家模型，是 一种用于提高深度学习模型性能和效率的架构。其核心思想 是通过引入多个独立的专家模型（Experts），每个输入数 据只选择和激活其中的一部分专家模型来进行处理，从而减 少计算量，提高训练和推理速度。",
+          "type": "list_item",
+          "text_id": 48,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（5）知识蒸馏：知识蒸馏是一种机器学习模型压缩方法， 旨在将大型模型的知识迁移到小型模型中，以提高模型性能 和泛化能力。知识蒸馏的核心思想是将复杂模型的知识转化 为更精简、更有效的表示，使其在保持高性能的同时，降低 计算复杂度和资源需求。作为一种先进的机器学习技术，其 核心理念在于将一个复杂、庞大的模型（通常称为教师模型） 的知识和经验，提炼并'灌输'给一个更小、更简单的模型 （学生模型）。这一过程不仅能够保留教师模型的预测能力",
+          "type": "list_item",
+          "text_id": 49,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 2,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 8
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 433.9019911025445,
+        "b": 727.860021107043,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 8,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 9
+        },
+        {
+          "text": "和准确性，同时还能显著提升学生模型的运行效率和计算性 能，使其在资源受限的环境下也能表现出色。",
+          "type": "text",
+          "text_id": 50
+        },
+        {
+          "text": "（6）强化学习：强化学习（Reinforcement Learning，简 称RL）是机器学习的一个重要分支，它研究的是智能体如何 采取行动以适应环境，从而最大化某种累积奖励。智能体没 有被告知要采取哪些行动，而是必须通过尝试来发现哪些行 动能产生最多的奖励。最具挑战性的是，本次行动不仅影响 本次的奖励，还可能影响下一个状态，进而影响所有后续的 奖励。试错搜索和延迟奖励是强化学习的两个最重要的特征。 3.前沿 AI 技术能力体系：多模态融合与场景适配",
+          "type": "list_item",
+          "text_id": 51,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）视觉语言一体化：内置跨模态编码器，实现图像、视 频与文本的无缝关联，如自动生成图像描述、视频摘要。",
+          "type": "list_item",
+          "text_id": 52,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）音频与传感器接入：新增音频预处理与时序传感器数 据解析模块，面向智能安防、物联网等场景快速部署。",
+          "type": "list_item",
+          "text_id": 53,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "4.前沿 AI 技术能力体系：实时推理与边缘部署",
+          "type": "list_item",
+          "text_id": 54,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）边缘推理优化：针对ARM、NPU、IPU 等异构硬件的模 型量化与裁剪，单设备延迟可低至50ms。",
+          "type": "list_item",
+          "text_id": 55,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）在线弹性伸缩：动态云边协同，按需分配计算资源， 保证高并发场景下的服务稳定性与成本效益。",
+          "type": "list_item",
+          "text_id": 56,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "5.前沿 AI 技术能力体系：MLOps 自动化全链路",
+          "type": "list_item",
+          "text_id": 57,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）自动化训练流水线：一键创建、监控与回滚训练任务，",
+          "type": "list_item",
+          "text_id": 58,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 3,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6609878540039,
+        "t": 793.5923156738281,
+        "r": 199.99642944335938,
+        "b": 764.1309814453125,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 9,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 10
+        },
+        {
+          "text": "集成自动超参搜索、自动特征工程与自动数据标注。",
+          "type": "text",
+          "text_id": 59
+        },
+        {
+          "text": "（2）模型合规：内置偏见检测、指标监控和审计日志，符 合欧盟AI法案（AI Act）和国内《人工智能标准化白皮书》 要求。",
+          "type": "list_item",
+          "text_id": 60,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "6.前沿 AI 技术能力体系：数据治理与安全",
+          "type": "list_item",
+          "text_id": 61,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）隐私计算支持：联邦学习、差分隐私、可信执行环境 （TEE）集成，保障跨组织数据协同与隐私合规。",
+          "type": "list_item",
+          "text_id": 62,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）数据血缘与可追溯性：自动生成数据血缘图谱，支持 全链路溯源与一键回溯。",
+          "type": "list_item",
+          "text_id": 63,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.前沿 AI 技术能力体系：智能体",
+          "type": "list_item",
+          "text_id": 64,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）智能体：从最基本的形式来看，智能体可以被定义为 一种应用程序，它结合了推理、逻辑以及对外部信息访问能 力，通过观察环境并利用其可用的工具对环境采取行动以尝 试实现预设目标。智能体具有自主性，可以在没有人类干预 的情况下独立行动。",
+          "type": "list_item",
+          "text_id": 65,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）多智能体协同：人工智能系统正逐步迈向多智能体架 构-众多专业化的智能体携手合作，以达成复杂目标。与传 统的单体式人工智能系统不同，多智能体架构将问题分解为 由专业智能体分别处理的独立任务。每个智能体都扮演明确 的角色，与其他智能体动态互动，以优化决策制定、知识检 索和执行过程。在核心层面，多智能体系统借助模块化、协",
+          "type": "list_item",
+          "text_id": 66,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 4,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.69561767578125,
+        "t": 793.5520286560059,
+        "r": 199.97744750976562,
+        "b": 764.2534713745117,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 10,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 11
+        },
+        {
+          "text": "作和层级化的原则，构建了一个强大的人工智能生态系统。 这些系统中的智能体可以根据其功能进行分类，包括规划智 能体、检索智能体、执行智能体、评估智能体等。 8.人工智能的产业应用：涵盖众多领域，如医疗领域的智能 辅助诊断、药物研发；金融领域的风险评估、智能投顾；教 育领域的个性化学习、智能辅导；制造业的质量检测、生产 优化等，不断创造新的经济增长点和产业形态。 9.近年来，全世界很多国家都把人工智能的推广上升至国 家战略的高度。2021年9月，英国政府发布《国家人工智 能战略》；2024年3月，欧洲议会正式通过欧盟《人工智 能法案》；2023年5月，美国白宫发布了《国家人工智能 研发战略计划》；2023年5月，日本政府新设'人工智能 战略会议'机构；2024年我国《政府工作报告》首次提出开 展'人工智能+'行动。",
+          "type": "text",
+          "text_id": 67
+        },
+        {
+          "text": "10.未来行业发展挑战：",
+          "type": "section_header",
+          "text_id": 68
+        },
+        {
+          "text": "（1）算力与绿色AI：如何在低碳环保前提下持续提升模型 能力。",
+          "type": "list_item",
+          "text_id": 69,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 5,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）数据与隐私合规：多国法规趋严，企业需构建全面的 数据治理体系。",
+          "type": "list_item",
+          "text_id": 70,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 5,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）通用智能探索：迈向AGI的长尾问题解决、跨领域迁 移与终身学习能力仍是研究重点。",
+          "type": "list_item",
+          "text_id": 71,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 5,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.71858978271484,
+        "t": 793.5763168334961,
+        "r": 199.96270751953125,
+        "b": 764.2308731079102,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 11,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 12
+        },
+        {
+          "text": "三、DeepSeek 产品引发的变革",
+          "type": "section_header",
+          "text_id": 72
+        },
+        {
+          "text": "1.DeepSeek 是由深度求索（DeepSeek）团队于 2023 年正式 研发的大语言模型（LLM）和多模态AI技术公司。公司专注 于基础模型研究和开源生态建设，致力于推动中国AI技术 实现自主可控。核心价值观首先是强调创新驱动，从模型结 构等基础层面进行研究，走到技术的前沿，去推动整个生态 发展。 其主要产品线包含： DeepSeek-R1、 DeepSeek-V3、 Janus 系列。",
+          "type": "list_item",
+          "text_id": 73,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 6,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2.DeepSeek-R1 大模型于 2025 年 1 月开源， 为大模型带来了 技术革新，推动国产AI技术自主可控，标志着国产大模型 在开源生态中的重要进展。DeepSeek实现了大模型性能突破， 推出MoE（Mixture of Experts）架构，采用动态路由算法、 稀疏化计算等关键技术，深度优化昇腾NPU、海光CPU，实 现国产芯片高效推理。",
+          "type": "list_item",
+          "text_id": 74,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 6,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "3.DeepSeek 的商业化模式为开源 +API 服务 + 云生态协同。一 方面DeepSeek 采用完全开源模式，如 DeepSeek-R1 以 MIT License 协议全面开源，允许全球开发者免费商用、任意修 改和衍生开发其模型，吸引大量开发者和企业使用其技术， 通过开源加速模型优化迭代，为后续商业化奠定基础。另一 方面，DeepSeek 提供 API 接口服务，按输入和输出 tokens 计费。企业和开发者可以基于DeepSeek的大模型快速构建",
+          "type": "list_item",
+          "text_id": 75,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 6,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.80182647705078,
+        "t": 793.4677543640137,
+        "r": 199.9410858154297,
+        "b": 764.3829345703125,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 12,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 13
+        },
+        {
+          "text": "和部署自己的应用程序， 满足特定业务需求。 此外， DeepSeek 也通过与云计算厂商的合作，建立完整的AI云计算生态， 进一步拓展其商业化路径。",
+          "type": "text",
+          "text_id": 76
+        },
+        {
+          "text": "4.DeepSeek 人才战略：专注于招募中国本土人才，不过分看 重候选人的过往履历，在人才的选拔标准中呈现出几个明显 的特点:",
+          "type": "list_item",
+          "text_id": 77,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）注重人才的热爱和好奇心。",
+          "type": "list_item",
+          "text_id": 78,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）更看重能力而非经验。不但看重人才院校背景，更关 注其在竟赛中的表现，偏爱年轻、优秀的应届毕业生，团队 的核心技术岗位基本以应届和毕业一两年的人为主。",
+          "type": "list_item",
+          "text_id": 79,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）DeepSeek 的员工背景多元化，团队汇聚了来自物理、 计算机、电子等多个领域的优秀人才。",
+          "type": "list_item",
+          "text_id": 80,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "5.DeepSeek 目前主要产品包括三大类：",
+          "type": "list_item",
+          "text_id": 81,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）DeepSeekV3 模型，基本上可以处理绝大多数种类的任 务，多项评测成绩接近GPT-4o。",
+          "type": "list_item",
+          "text_id": 82,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）DeepSeek Rl 和 DeepSeek Rl Zero 推理模型，R1 性能 与GPTo1 不相上下,在需要逻辑推理的任务上更擅长，比如 写代码,做数学题。同时R1的成本也会更高。",
+          "type": "list_item",
+          "text_id": 83,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）Janus-Pro 和 JanusFlow 系列的多模态模型，其中 Janus-Pro-7B 能够根据文本提示生成图像， 其性能与0penAI 的DALL-E3 以及 Stability Al 的 StableDiffusion 相当。",
+          "type": "list_item",
+          "text_id": 84,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.73095703125,
+        "t": 793.6742515563965,
+        "r": 199.94717407226562,
+        "b": 764.2580947875977,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 13,
+      "content": [
+        {
+          "text": "6.DeepSeek 主要技术创新点：",
+          "type": "list_item",
+          "text_id": 85,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）采用了专家混合架构(DeepSeek MoE)，允许模型根据 输入数据的特性动态激活最适合的专家子集。这样可以在处 理不同任务时更高效地利用计算资源，同时保持性能稳定。",
+          "type": "list_item",
+          "text_id": 86,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）在后训练阶段特别是在推理模型的训练中大规模使用 强化学习(RL)技术， DeepSeekR1 采用冷启动数据引入和两阶 段强化学习的方法来改进模型的训练流程。这不仅提升了模 型的可读性和多语言处理能力，还增强了其在多个任务上的 通用性。如GPR0 强化学习算法，简化训练过程降低内存消 耗，提升推理链条质量。",
+          "type": "list_item",
+          "text_id": 87,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）引入了多头潜注意力机制(MLA)，通过低秩联合压缩技 术减少推理时的内存需求，提高计算效率。",
+          "type": "list_item",
+          "text_id": 88,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）采用知识蒸馏和模型压缩技术，DeepSeekRl通过蒸馏 技术将大模型的推理能力传递给较小的模型，从而在不牺牲 太多性能的前提下降低了模型的尺寸和计算需求。这使得小 模型也能在多项推理基准测试中对标甚至超越直接进行强 化学习训练的小型 0penAI o1 模型。",
+          "type": "list_item",
+          "text_id": 89,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.DeepSeek-R1 中引入冷启动数据(cold-start data)的核心 优势用于解决DeepSeek-R1-Zero 的可读性和语言混合问题。 冷启动数据带来三大优势：",
+          "type": "list_item",
+          "text_id": 90,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）稳定性，为训练提供高质量的初始策略，避免早期探",
+          "type": "list_item",
+          "text_id": 91,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 7,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 14
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 301.9059938092122,
+        "b": 727.860021107043,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 14,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 15
+        },
+        {
+          "text": "索阶段的输出混乱。",
+          "type": "text",
+          "text_id": 92
+        },
+        {
+          "text": "（2）可读性，通过模板化输出(如总结模块)提升生成内容 的用户友好性。",
+          "type": "list_item",
+          "text_id": 93,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）加速收敛，减少训练所需的步数。 冷启动数据就像给模型一本'参考答案格式手册'。虽然纯 RL 能让模型学会解题，但它的答案可能写得乱七八糟。通过 先教模型如何规范地写步骤和总结，再让它自由发挥，最终 答案既正确又容易看懂。 8.与 0penAI 的 o1 系列模型相比，DeepSeek-Rl 在技术方面 的核心竞争力表现为：",
+          "type": "list_item",
+          "text_id": 94,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）训练效率高，DeepSeek-R1 通过纯 RL 和冷启动策略在 更少的数据量下达到可比性能，在美国数学邀请赛AIME2024 的测试中，R1取得了79.8%的成绩，甚至略高于o1。",
+          "type": "list_item",
+          "text_id": 95,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）开源生态，开放模型权重及蒸馏后的1.5B-70B系列模 型,推动社区研究和应用。",
+          "type": "list_item",
+          "text_id": 96,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）多任务通用性，在非STEM任务，如AlpacaEval2.0 写 作中表现更优(AlpacaEval 2.0 是一个指令遵循评估，它利 用 LLM 来评估生成质量)。",
+          "type": "list_item",
+          "text_id": 97,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）技术透明性，完整公开训练方法和失败案例，促进学 术讨论。DeepSeek-R1 不仅解题能力和 0penAI 的模型差不 多，还免费开放了代码和小型版本，让更多人能使用和改进。",
+          "type": "list_item",
+          "text_id": 98,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6474380493164,
+        "t": 793.561767578125,
+        "r": 199.918212890625,
+        "b": 764.1966400146484,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 15,
+      "content": [
+        {
+          "text": "同时，它在写作文、答常识题等方面也更厉害。",
+          "type": "list_item",
+          "text_id": 99,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "9.DeepSeek 开源了多个重要的模型，包括 DeepSeek-V3、 DeepSeek-R1、R1-Zero 等，且开源了基于这些模型蒸馏得到 的多个小模型，包括1.5B、7B、8B、14B、32B、70B 等版本。 以DeepSeek Rl 为例，开源内容包括:",
+          "type": "list_item",
+          "text_id": 100,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）模型代码，包括模型训练、推理等核心代码。",
+          "type": "list_item",
+          "text_id": 101,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）预训练权重。",
+          "type": "list_item",
+          "text_id": 102,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）技术文档，包含混合专家架构(MoE)Transformer 架构 中的注意力计算方法优化等新技术。",
+          "type": "list_item",
+          "text_id": 103,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）训练算法细节，如采用两阶段训练策略、GRPO算法以 优化策略网络、多层次奖励机制和'思考-回答'双阶段训 练模板。",
+          "type": "list_item",
+          "text_id": 104,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（5）使用教程，帮助用户快速上手各种任务并理解技术细 节。",
+          "type": "list_item",
+          "text_id": 105,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "同时，DeepSeekR1 在代码库和模型层面均采用了宽松的MIT 许可证，允许用户自由使用、修改、分发，甚至商用。 10.DeepSeek 的开源生态对 AI 行业产生的影响：",
+          "type": "list_item",
+          "text_id": 106,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）改变开源闭源竞争态势，验证了开源模型可接近闭源 性能，吸引Meta 等巨头加码开源社区，形成'技术共享生态繁荣-反哺创新',的正循环，使闭源阵营的垄断受到制 衡。",
+          "type": "list_item",
+          "text_id": 107,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 16
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 425.97999126499053,
+        "b": 727.860021107043,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 16,
+      "content": [
+        {
+          "text": "（2）加速AI应用爆发和终端升级。应用方面，企业私有部 署与自主微调成本降低，使得以Agent为代表的AI应用能 够更快实现ROI的平衡，从而带来应用的井喷。终端方面， DeepSeek-R1 允许用户蒸馏实现端侧模型的训练，将带来端 侧模型能力的批量升级，进而带来用户体验的大幅提升。",
+          "type": "list_item",
+          "text_id": 108,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）加剧资源竞争，模型效率提升反推算力总需求增长， 数据价值凸显，高质量语料库与合成数据技术成竞争焦点。",
+          "type": "list_item",
+          "text_id": 109,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）提升中国AI产业竞争力，一方面让中国的AI模型标 准成为全球的第二选择，另一方面让国产芯片、国产模型与 国产算力基础设施形成国产AI生态的闭环。",
+          "type": "list_item",
+          "text_id": 110,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 8,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 17
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 505.90898962599204,
+        "b": 603.0600174879968,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 17,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 18
+        },
+        {
+          "text": "第二部分：息壤智算重点产品能力解析",
+          "type": "section_header",
+          "text_id": 111
+        },
+        {
+          "text": "一、息壤智算一体机",
+          "type": "section_header",
+          "text_id": 112
+        },
+        {
+          "type": "picture",
+          "picture_id": 19
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 113
+        },
+        {
+          "text": "1.息壤智算一体机目前的芯片规格主要有910B3、910B4、 300IDuo、H20 等。",
+          "type": "list_item",
+          "text_id": 114,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 9,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2.息壤智算一体机的产品特点主要由以下几点：训推用一体、 全国产化、超高效能、极简运维。",
+          "type": "list_item",
+          "text_id": 115,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 9,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "3.息壤智算一体机分为几种规格：推理一体机、训推一体机、 应用一体机，不同规格之间主要是是预装的软件不一样。",
+          "type": "list_item",
+          "text_id": 116,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 9,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "4.息壤智算一体机面向的客户场景主要有：模型推理场景、 训推一体场景、场景化应用场景。",
+          "type": "list_item",
+          "text_id": 117,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 9,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "5.智算一体机运维责任分工：省公司承担一二线运维，云公 司承担三线远程运维。",
+          "type": "list_item",
+          "text_id": 118,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 9,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "6. 息 壤 智 算 一 体 机 可 以 交 付 的 模 型 列 表 有 ： DeepSeek-R1-Distill-Qwen-7B 、",
+          "type": "text",
+          "text_id": 119
+        },
+        {
+          "text": "DeepSeek-R1-Distill-Qwen14B 、",
+          "type": "text",
+          "text_id": 120
+        },
+        {
+          "text": "DeepSeek-R1-Distill-Qwen-32B、 DeepSeek-R1 671B （INT8） 、",
+          "type": "text",
+          "text_id": 121
+        },
+        {
+          "text": "DeepSeek-V3 671B（INT8），超出以上范围的需要沟通商务",
+          "type": "text",
+          "text_id": 122
+        },
+        {
+          "text": "情况后再进行交付。",
+          "type": "text",
+          "text_id": 123
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6766586303711,
+        "t": 793.6272888183594,
+        "r": 199.87037658691406,
+        "b": 764.3117904663086,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 18,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 20
+        },
+        {
+          "text": "7.续费说明：续费价格按前3年总费用的10%计算，即续费 年价=前3年总价格×10%。该定价主要基于设备剩余价值与 服务成本考量，并且给予老用户一定优惠。",
+          "type": "list_item",
+          "text_id": 124,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 10,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "8.息壤智算一体机发货后不允许退订。",
+          "type": "list_item",
+          "text_id": 125,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 10,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "9.息壤智算一体机对客户安装环境具体要求为：一体机安装 对客环境要求包括：机房环境(空间、电力、散热等)、网络 环境（网段分配）、公网ip、运维通道、安防等。具体需求 确定后，进行现场工勘并提供工勘报告。",
+          "type": "list_item",
+          "text_id": 126,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 10,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "10.客户作为使用智算一体机运营业务的运营主体，需要承 担其所运营智算一体机的网络和信息安全责任。",
+          "type": "text",
+          "text_id": 127
+        },
+        {
+          "text": "二、息壤一站式智算服务平台",
+          "type": "section_header",
+          "text_id": 128
+        },
+        {
+          "type": "picture",
+          "picture_id": 21
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 129
+        },
+        {
+          "text": "1.息壤一站式智算服务产品定位:提供训练数据管理、模型 开发（代码式开发工具、预置大模型、预置开发环境）、模 型训练、模型精调、模型管理、模型评估、服务部署到模型 服务调用的全链路功能。",
+          "type": "text",
+          "text_id": 130
+        },
+        {
+          "text": "2.息壤一站式智算服务计费方式：包周期（月/年）计费，",
+          "type": "list_item",
+          "text_id": 131,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 11,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "按需计费，按Tokens计费。",
+          "type": "list_item",
+          "text_id": 132,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 11,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "息 壤 一 站 式 智 算 服 务 支 持 开 发 机 类 型 :vscode ，",
+          "type": "list_item",
+          "text_id": 133,
+          "orig": "3. 息 壤 一 站 式 智 算 服 务 支 持 开 发 机 类 型 :vscode ，",
+          "enumerated": true,
+          "marker": "3.",
+          "group_id": 11,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6692886352539,
+        "t": 793.6038856506348,
+        "r": 199.977783203125,
+        "b": 764.1641387939453,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 19,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 22
+        },
+        {
+          "text": "JupyterLab。",
+          "type": "text",
+          "text_id": 134
+        },
+        {
+          "text": "4.一站式智算服务平台广泛应用于多种场景，包括各基础大 模型厂商，各种拥有行业和场景专业知识与数据的行业客户， 如科研院所、大专院校和教育机构、政府、金融机构、工业 企业、科技单位、医院等。",
+          "type": "text",
+          "text_id": 135
+        },
+        {
+          "text": "5.平台异构算力目前支持：英伟达，昇腾等多型号算力卡。 6. 模 型 训 练 目 前 支 持 的 模 型 训 练 框 架:tensorflow2,pytorch,Mindspore。 7.训练任务出现异常、任务断点续训、任务运行完成时，可 以通过短信，邮箱告警。 8.平台支持将用户精调后的模型发布为在线服务，同时也支 持直接调用预置模型的在线服务。 9.公有云平台数据集管理支持基于ZOS，HPFS存储类型创建 及管理。 10.服务接入可以将预置服务及我的服务打包为服务组，生 成AppKey 供用户调用。",
+          "type": "list_item",
+          "text_id": 136,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 12,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "三、息壤算力互联调度平台",
+          "type": "section_header",
+          "text_id": 137
+        },
+        {
+          "type": "picture",
+          "picture_id": 23
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 138
+        },
+        {
+          "text": "1.产品定位与核心功能：息壤算力互联调度平台作为统一资",
+          "type": "text",
+          "text_id": 139
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.71310424804688,
+        "t": 793.6616897583008,
+        "r": 199.91009521484375,
+        "b": 764.1587829589844,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 20,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 24
+        },
+        {
+          "text": "源调度和交易平台，在算力互联接入、促成交易、闭环运营、 符合政策方面的核心功能。 2.算力接入模式：平台支持的多种算力接入方式，如算力插 件、运营层对接、算力网关、精装修PaaS等模式的特点。 3.平台功能模块：门户管理、算力市场、应用市场的具体功 能，支付管理与算力券的使用规则和流程。 4.服务运营：文档中心、服务工单、开箱设置等服务运营板 块的功能与作用。 5.不同算力服务特性：通算、智算、超算服务各自的技术特 点、资源管理方式及适用场景。 6.关键技术：算力并网的标准化接入规范、算力度量体系、 算力调度策略等关键技术要点。 7.运营运维平台：运营运维平台中资源管理、商品管理、余 额管理、算力大屏的功能及作用。 8.AI 助手功能：息壤 AI 助手的智能导航、智能问答及智能 调度推荐能力。 9.应用场景与商业模式：平台在科研教育、异构算力提效等 场景的应用，以及收费、交付模式等商业要素。 10.部署建设与运维：平台的部署建设模式、核心模块，以",
+          "type": "list_item",
+          "text_id": 140,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 13,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "及一二三线运维的责任划分和故障处理流程。",
+          "type": "list_item",
+          "text_id": 141,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 13,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.72785186767578,
+        "t": 793.5350074768066,
+        "r": 199.92010498046875,
+        "b": 764.1677932739258,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 21,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 25
+        },
+        {
+          "text": "四、AOne 一站式混合办公",
+          "type": "section_header",
+          "text_id": 142
+        },
+        {
+          "type": "picture",
+          "picture_id": 26
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 143
+        },
+        {
+          "text": "1.产品定位与核心架构",
+          "type": "section_header",
+          "text_id": 144
+        },
+        {
+          "text": "定位：面向政企机构、跨国企业及中大型企业的混合办公解 决方案，致力于解决效率、安全与协同问题。",
+          "type": "text",
+          "text_id": 145
+        },
+        {
+          "text": "核心架构：基于身份、智能、办公、安全、应用生态五大体 系，依托息壤智算服务与零信任架构支撑。",
+          "type": "text",
+          "text_id": 146
+        },
+        {
+          "text": "三大应用场景-智能办公",
+          "type": "list_item",
+          "text_id": 147,
+          "orig": "2. 三大应用场景-智能办公",
+          "enumerated": true,
+          "marker": "2.",
+          "group_id": 14,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "构建'企业专属知识库-对话引擎+AI助手'三维智能架构， 实现企业办公全链路赋能，重塑企业生产力，包含三大组件：",
+          "type": "text",
+          "text_id": 148
+        },
+        {
+          "text": "（1）企业专属知识库：支持本地+云端知识整合，NLP智能 检索，权限动态脱敏。",
+          "type": "list_item",
+          "text_id": 149,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 15,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）智能对话引擎：结合DeepSeek大模型，支持联网搜索、 自动纪要生成及结构化答案输出。",
+          "type": "list_item",
+          "text_id": 150,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 15,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）AI 助手：覆盖公文撰写、合同审核、数据分析和图像 处理，释放高阶人力价值。",
+          "type": "list_item",
+          "text_id": 151,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 15,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "三大应用场景-综合办公一体化服务",
+          "type": "list_item",
+          "text_id": 152,
+          "orig": "3. 三大应用场景-综合办公一体化服务",
+          "enumerated": true,
+          "marker": "3.",
+          "group_id": 15,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "基于息壤智算服务底座，结合云网融合优势，打造极致价值 的综合办公智能体应用，集成功能：云会议、云邮箱、云空",
+          "type": "text",
+          "text_id": 153
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.64356994628906,
+        "t": 793.588249206543,
+        "r": 200.0037078857422,
+        "b": 764.2397079467773,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 22,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 27
+        },
+        {
+          "text": "间、智能日程及文档协作，打破应用壁垒。 核心卖点：",
+          "type": "text",
+          "text_id": 154
+        },
+        {
+          "text": "（1）一个终端，解决碎片化办公问题：办公协作高频场景 集成于单一终端，实现文件存储、即时通讯、视频会议和 智能办公辅助等功能。功能间深度交互，数据流转顺畅。 简化应用管理，提升员工工作专注度。",
+          "type": "list_item",
+          "text_id": 155,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）协同办公：打通多款应用间的数据壁垒，通过开放能 力连接企业自建平台、息壤智能体应用、AOne云空间， 构建专属协同办公环境。",
+          "type": "list_item",
+          "text_id": 156,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）聊天即网盘：一键转存会话文件，支持180天版本管 理。",
+          "type": "list_item",
+          "text_id": 157,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）全球加速：提供多种接入方式，快速构建安全、高效、 智能的AOne 网络服务，满足移动办公、海外访问、跨境 加速、多云互联等场景。",
+          "type": "list_item",
+          "text_id": 158,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "三大应用场景-安全办公纵深防护体系 构建覆盖终端、网络、数据的一站式纵深防御体系，全栈信 创自主可控筑牢数字资产壁垒，产品能力如下：",
+          "type": "list_item",
+          "text_id": 159,
+          "orig": "4. 三大应用场景-安全办公纵深防护体系 构建覆盖终端、网络、数据的一站式纵深防御体系，全栈信 创自主可控筑牢数字资产壁垒，产品能力如下：",
+          "enumerated": true,
+          "marker": "4.",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）零信任访问安全：基于身份的访问控制策略，分层、 细粒度的安全管控策略，联动访问控制引擎。",
+          "type": "list_item",
+          "text_id": 160,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）传输安全：基于L3～7层零信任接入能力，节点内置 WAF、DDoS 防护，平台级别的安全兜底。",
+          "type": "list_item",
+          "text_id": 161,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.58425903320312,
+        "t": 793.606071472168,
+        "r": 199.95387268066406,
+        "b": 764.1956558227539,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 23,
+      "content": [
+        {
+          "text": "（3）终端安全：包含基线检测、病毒查杀、文件实时防护、 敏感文件识别、安全空间。",
+          "type": "list_item",
+          "text_id": 162,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）数据安全：空间独享、权限可控。租户级别的隔离、 加密、访问控制等多重措施，确保数据安全。 5.三大应用场景-安全办公纵深防护体系核心卖点",
+          "type": "list_item",
+          "text_id": 163,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）远程办公VPN替换--以最小权限管控，持续认证、 动态调权，阻断异常。对外'0'暴露，统一多云访问， 借CDN 加速，提升体验与运维效率。",
+          "type": "list_item",
+          "text_id": 164,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）终端管理办公场景--一个终端一站式解决杀毒与资 产管理，凭智能策略保障合规终端接入，借安全监测实现 实名行为审计、精准溯源。",
+          "type": "list_item",
+          "text_id": 165,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）攻防演练防钓鱼--利用防钓鱼检测引擎、云端情报 库等，结合访问基线学习和异常行为分析，并且通过零信 任中心进行统一身份认证和控制， 终端安全管理与策略引 擎协同，实现流量全接管、进程采集等功能，全方位抵御 社工钓鱼攻击，保障企业办公安全。",
+          "type": "list_item",
+          "text_id": 166,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "6.智能办公的政企行业场景打法",
+          "type": "list_item",
+          "text_id": 167,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）目标客户：积极推动数字化转型的企业、依赖高效检 索的企业、混合办公需求强的企业、追求轻资产运营 与按需付费模式。",
+          "type": "list_item",
+          "text_id": 168,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）需求场景：",
+          "type": "list_item",
+          "text_id": 169,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 28
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 513.22998947587,
+        "b": 696.6600202022814,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 24,
+      "content": [
+        {
+          "text": "①企业内部知识管理：多部门数据分散，信息调用效 率低，需要统一存储和整合。",
+          "type": "list_item",
+          "text_id": 170,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②跨团队协作与知识共享：团队分布在全球，需要实 现全球团队实时同步项目文档，协同工作。",
+          "type": "list_item",
+          "text_id": 171,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③合规驱动：强监管领域（如医疗、政府）的数据安 全与权限控制需求。",
+          "type": "list_item",
+          "text_id": 172,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 16,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 29
+        },
+        {
+          "text": "（3）产品卖点：",
+          "type": "section_header",
+          "text_id": 173
+        },
+        {
+          "text": "①专属知识库：打通多源异构数据，支持智能检索与 生成，提升知识复用率。",
+          "type": "list_item",
+          "text_id": 174,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 17,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②AI 智能对话：结合企业内部知识库与联网搜索，提 供精准答案与实时分析。",
+          "type": "list_item",
+          "text_id": 175,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 17,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③AI 办公助手：覆盖办公全流程，支持文档创作、数 据分析与图像处理，提升生产力。",
+          "type": "list_item",
+          "text_id": 176,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 17,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "④安全合规：采用零信任架构，动态权限管控与敏感 数据拦截，确保您的数据安全无虞。",
+          "type": "list_item",
+          "text_id": 177,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 17,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.智能办公教育行业场景打法",
+          "type": "section_header",
+          "text_id": 178
+        },
+        {
+          "text": "（1）目标客户：",
+          "type": "section_header",
+          "text_id": 179
+        },
+        {
+          "text": "①期望通过AI应用来进行教学辅助、学习支持、管理 评估、个性化教育等方面进行提升的机构。",
+          "type": "list_item",
+          "text_id": 180,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 18,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②预算有限的教育机构。",
+          "type": "list_item",
+          "text_id": 181,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 18,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）需求场景：",
+          "type": "section_header",
+          "text_id": 182
+        }
+      ],
+      "page_dimensions": {
+        "l": 131.99999729325026,
+        "t": 740.5300214744574,
+        "r": 505.1869896407971,
+        "b": 696.6600202022814,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 25,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 30
+        },
+        {
+          "text": "①提升备课效率：多部门数据分散，信息调用效率低， 需要统一存储和整合。",
+          "type": "list_item",
+          "text_id": 183,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 19,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②老师重复答疑精力分散：经常需要实时响应学生提 问，无精力做更深层次的研究。",
+          "type": "list_item",
+          "text_id": 184,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 19,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③科研提效：大量的学术文献与实验数据需要整理， 编写论文框架与研究图表。",
+          "type": "list_item",
+          "text_id": 185,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 19,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）核心卖点：",
+          "type": "section_header",
+          "text_id": 186
+        },
+        {
+          "text": "①云上知识库：支持多校区教案共享与版本控制，教 师可协作编辑并同步更新教学资源池，避免重复劳 动。",
+          "type": "list_item",
+          "text_id": 187,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 20,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②智能备课：结合知识库与联网搜索，提供精准教材 解析、跨学科案例库。",
+          "type": "list_item",
+          "text_id": 188,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 20,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③个性化学习：学生可通过自然语言交互获得解题思 路， 系统自动关联知识库中的相似题型与微课资源。",
+          "type": "list_item",
+          "text_id": 189,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 20,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "8.综合办公场景打法",
+          "type": "text",
+          "text_id": 190
+        },
+        {
+          "text": "（1）目标用户",
+          "type": "section_header",
+          "text_id": 191
+        },
+        {
+          "text": "①行业分布",
+          "type": "section_header",
+          "text_id": 192
+        },
+        {
+          "text": "1)数字化转型先锋企业：科技/互联网、金融、制造 等信息化需求迫切的行业。",
+          "type": "list_item",
+          "text_id": 193,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 21,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2)跨区域组织：跨国企业、高校及科研机构（需跨 境协同与资源访问）。",
+          "type": "list_item",
+          "text_id": 194,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 21,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.65572357177734,
+        "t": 793.6122436523438,
+        "r": 199.81903076171875,
+        "b": 764.1736526489258,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 26,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 31
+        },
+        {
+          "text": "②痛点特征",
+          "type": "section_header",
+          "text_id": 195
+        },
+        {
+          "text": "1)多终端分散管理（PC/移动/云端设备混杂）。",
+          "type": "list_item",
+          "text_id": 196,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 22,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2)办公软件割裂导致效率低下（如会议/邮箱/文档 数据孤立）。",
+          "type": "list_item",
+          "text_id": 197,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 22,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）需求场景与解决方案",
+          "type": "section_header",
+          "text_id": 198
+        },
+        {
+          "text": "数据孤岛与协作低效",
+          "type": "text",
+          "text_id": 199,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "云空间支持聊天文件一键转存、团队文档实时协作（自动版本管 理）",
+          "type": "text",
+          "text_id": 200,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "跨境资源访问延迟",
+          "type": "text",
+          "text_id": 201,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "SRV6 智能选路+全球加速网络（香港/东京/新加坡节点保障低时 延）",
+          "type": "text",
+          "text_id": 202,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "会议与知识沉淀脱节",
+          "type": "text",
+          "text_id": 203,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "AI 会议自动生成纪要/字幕，并归档至企业知识库，支持智能检 索。",
+          "type": "text",
+          "text_id": 204,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "终端安全与效能管理 行为审计+员工效能分析工具（识别技能瓶颈，优化工作量分配）",
+          "type": "text",
+          "text_id": 205,
+          "group_id": 23,
+          "group_name": "group",
+          "group_label": "key_value_area"
+        },
+        {
+          "text": "（3）核心卖点",
+          "type": "section_header",
+          "text_id": 206
+        },
+        {
+          "text": "①一体化平台",
+          "type": "section_header",
+          "text_id": 207
+        },
+        {
+          "text": "消息（IM）、云空间、邮箱（防钓鱼）、会议（AI纪 要）深度集成，打破应用壁垒。",
+          "type": "text",
+          "text_id": 208
+        },
+        {
+          "text": "②AI 赋能提效",
+          "type": "section_header",
+          "text_id": 209
+        },
+        {
+          "text": "文档智能处理（自动分类/检索）、会议内容自动结构 化（节省50%整理时间）。",
+          "type": "text",
+          "text_id": 210
+        },
+        {
+          "text": "③安全可控",
+          "type": "section_header",
+          "text_id": 211
+        },
+        {
+          "text": "企业数据空间独享权限管控，内外网隔离+传输加密 （符合信创要求）。",
+          "type": "text",
+          "text_id": 212
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.66297149658203,
+        "t": 793.6268920898438,
+        "r": 199.97850036621094,
+        "b": 764.2191543579102,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 27,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 32
+        },
+        {
+          "text": "④全球覆盖",
+          "type": "section_header",
+          "text_id": 213
+        },
+        {
+          "text": "专线资源+自研传输优化技术，保障跨国/跨境办公流 畅性。",
+          "type": "text",
+          "text_id": 214
+        },
+        {
+          "text": "9.安全办公场景打法",
+          "type": "section_header",
+          "text_id": 215
+        },
+        {
+          "text": "（1）行业分布",
+          "type": "section_header",
+          "text_id": 216
+        },
+        {
+          "text": "①政企机构：政府、金融、医疗等对数据合规性要求 严格的行业。",
+          "type": "list_item",
+          "text_id": 217,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 24,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②跨国企业：需防范跨境数据传输风险及统一终端管 理的组织。",
+          "type": "list_item",
+          "text_id": 218,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 24,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③中大型企业：多终端（PC/移动/云桌面）混合办公 且面临安全运维压力的企业。",
+          "type": "list_item",
+          "text_id": 219,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 24,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）核心痛点：",
+          "type": "section_header",
+          "text_id": 220
+        },
+        {
+          "text": "①传统VPN存在权限混乱、暴露面攻击风险。",
+          "type": "list_item",
+          "text_id": 221,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 25,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "②终端设备碎片化（Win/Mac/Linux 等），安全基线难 统一。",
+          "type": "list_item",
+          "text_id": 222,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 25,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "③钓鱼邮件、恶意软件等'最后一公里'安全威胁。",
+          "type": "text",
+          "text_id": 223
+        },
+        {
+          "text": "（3）核心卖点",
+          "type": "text",
+          "text_id": 224
+        },
+        {
+          "text": "①全链路安全防护",
+          "type": "section_header",
+          "text_id": 225
+        },
+        {
+          "text": "终端（基线检测/病毒查杀）-网络（零信任动态授权）数据（加密隔离）三层防护。",
+          "type": "text",
+          "text_id": 226
+        },
+        {
+          "text": "②信创合规",
+          "type": "section_header",
+          "text_id": 227
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.71688079833984,
+        "t": 793.5698623657227,
+        "r": 199.96563720703125,
+        "b": 764.235969543457,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 28,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 33
+        },
+        {
+          "text": "全栈国产化技术（天翼云底座+慧泽大模型），通过等保/ 密评认证。",
+          "type": "text",
+          "text_id": 228
+        },
+        {
+          "text": "③轻量化部署",
+          "type": "section_header",
+          "text_id": 229
+        },
+        {
+          "text": "云端集中管理策略， 传统安全设备交付周期从周级缩短至 小时级。",
+          "type": "text",
+          "text_id": 230
+        },
+        {
+          "text": "④AI 增强防御",
+          "type": "section_header",
+          "text_id": 231
+        },
+        {
+          "text": "钓鱼邮件意图分析、 异常进程智能拦截 （降低误报率50%） 。 10.天翼云 AOne 混合办公与竞品对比：主要针对可信设备管 理、多中心接入、Web入侵防御能力相对较强，对于安全性 或灵活性要求高的的企业更有优势。针对企业智能办公需求， 增加了智能办公、综合办公的原子能力，与其它友商对比， 有明显能力栈优势。",
+          "type": "text",
+          "text_id": 232
+        },
+        {
+          "text": "五、AI 云电脑",
+          "type": "section_header",
+          "text_id": 233
+        },
+        {
+          "type": "picture",
+          "picture_id": 34
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 234
+        },
+        {
+          "text": "1.天翼云电脑 DeepSeek 实操路径:建议通过天翼云电脑 AI 应用中心使用DeepSeek,天翼云电脑用户可通过以下三个路 径使用专享DeepSeek 服务：",
+          "type": "text",
+          "text_id": 235
+        },
+        {
+          "text": "（1）在云电脑内使用：用户在天翼云电脑中可通过桌面快 捷方式、桌面AI悬浮球、alt+e快捷键、划词/截图四种",
+          "type": "text",
+          "text_id": 236
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6551284790039,
+        "t": 793.6333808898926,
+        "r": 199.95413208007812,
+        "b": 764.0982513427734,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 29,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 35
+        },
+        {
+          "text": "方式唤醒AI应用中心，并使用自带的DeepSeek服务。",
+          "type": "list_item",
+          "text_id": 237,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）在手机/平板上使用：天翼云电脑/天翼云手机APP内 嵌AI应用中心板块， 拥有天翼云电脑/天翼云手机账号的 用户在登录APP后，无需登录云电脑即可便捷使用AI应 用中心及自带的DeepSeek服务。",
+          "type": "list_item",
+          "text_id": 238,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）通过浏览器使用：通过任意浏览器访问AI应用中心网 页版(https://eaichat.ctyun.cn/chat/#/aichat)， 并使 用绑定了天翼云电脑/天翼云手机的账号登录后，即可使 用AI应用中心及自带的DeepSeek服务。",
+          "type": "list_item",
+          "text_id": 239,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2.在使用 DeepSeek 时，掌握'提问黄金公式'可以有效提",
+          "type": "list_item",
+          "text_id": 240,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "升回答质量，即明确身份+具体任务+细节约束+输出格式。",
+          "type": "list_item",
+          "text_id": 241,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "3.天翼云电脑在AI应用中心提供专属智库能力，包含企业 专属智库及个人专属智库。企业专属智库打造企业专属知识 空间；个人专属智库无需开通，是可直接使用的个人知识库， 操作步骤如下：",
+          "type": "list_item",
+          "text_id": 242,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）用户登录云电脑，打开'AI应用中心'，点击右上角 ' ⋮ '。",
+          "type": "list_item",
+          "text_id": 243,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）点击'专属智库'，进入智库管理页面。",
+          "type": "list_item",
+          "text_id": 244,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）点击'个人专属智库'，点击'上传文件''，可将 个人文件直接上传到个人专属智库，支持Word、Excel、PPT、 PDF、TXT、图片等文件格式。",
+          "type": "list_item",
+          "text_id": 245,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.62071990966797,
+        "t": 793.5648307800293,
+        "r": 199.8922119140625,
+        "b": 764.1954956054688,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 30,
+      "content": [
+        {
+          "text": "（4）或开启'聊天文件自动上传'，支持在对话窗口中文 件自动上传到个人专属智智库。",
+          "type": "list_item",
+          "text_id": 246,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（5）点击对话窗口中的'专属智库'。选择指定的专属智 库，AI应用中心会优先使用指定的智库内容进行推理回复。 4. 进入天翼云电脑，打开'AI应用中心'，默认进入'AI 助手'，全面接入DeepSeek，在深度推理、数据分析、决策 支持、智能化检索和推荐等方面能力均有大幅提升。通过自 然交互语言进行智能会话，充当用户的专属助理，提供智能 问答、信息检索、文字润色、翻译等功能。支持提供 DeepSeek-R1-70B 尊享版、671B 满血版、通义千问 QwQ-32B 三个大模型，覆盖办公、教育、娱乐、生活全场景的智能问 答需求以及场景化内容生成需求。",
+          "type": "list_item",
+          "text_id": 247,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 26,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 36
+        },
+        {
+          "text": "5.AI 云电脑提供支持企业新增自有大模型功能。用户将大模 型的API地址和APIKey 配置后即可在AI助手进行会话。",
+          "type": "text",
+          "text_id": 248
+        },
+        {
+          "text": "（1）可以通过设置的企业子管理员账号登录AI云电脑，打 开AI应用中心，点击左上角三个点，打开'设置'功能。",
+          "type": "list_item",
+          "text_id": 249,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 27,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）打开设置页面，点击'基础设置'，选择企业名称， 点击新增，添加自己的大模型。",
+          "type": "list_item",
+          "text_id": 250,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 27,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）新增自有大模型，需要确认并填写以下字段：",
+          "type": "list_item",
+          "text_id": 251,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 27,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "1 大模型显示名称+描述。 设置后将会显示在大模型切",
+          "type": "list_item",
+          "text_id": 252,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 27,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 505.1869896407971,
+        "b": 696.6600202022814,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 31,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 37
+        },
+        {
+          "text": "换列表，名称和描述建议体现企业元素，品牌辨识 度更高。",
+          "type": "text",
+          "text_id": 253
+        },
+        {
+          "text": "2 大模型类型。支持选择'官方平台DeepSeek'、 '百 度平台DeepSeek'、 '自有平台 DeepSeek'三个选 项，如有需求可联系我们拓展更多平台的DeepSeek 大模型的支持。",
+          "type": "list_item",
+          "text_id": 254,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "3 API 地址。 需填写支持公网访问API地址，API地址 格式推荐：{base_url}/chat/completions。 如无法 公网访问，请联系天翼云售前人员提供内网解决方 案。",
+          "type": "list_item",
+          "text_id": 255,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "4 Model 名称。需填写大模型的Medel 名称，可查看 相关的接口文档。",
+          "type": "list_item",
+          "text_id": 256,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "5 APIKey。需填写大模型开放平台申请的有效的 APIKey。",
+          "type": "list_item",
+          "text_id": 257,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）自有大模型添加后，企业用户在AI助手会话时，可选 择自有大模型进行聊天，开启专属大模型智能体验。",
+          "type": "list_item",
+          "text_id": 258,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "6.AI 云电脑快速制作视频，AI应用中心提供剪映|短视频创 作助手，客户可以通过输入视频主题、风格和具体要求获得 视频文案，进一步结合剪映快速制作所需的视频，使用步骤：",
+          "type": "list_item",
+          "text_id": 259,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）通过左侧导航栏-AI协同-生活，或上方搜索框输入'思 维导图'等关键字，找到剪映|短视频创作助手。",
+          "type": "list_item",
+          "text_id": 260,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.72956848144531,
+        "t": 793.6518783569336,
+        "r": 199.9614715576172,
+        "b": 764.0681610107422,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 32,
+      "content": [
+        {
+          "text": "（2）输入相关短视频主题和要求，此时可打开联网搜索增 加信息实时准确性。",
+          "type": "list_item",
+          "text_id": 261,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）等待生成结果，点击文末的【复制并打开剪映】，跳 转到相关网页，进入【AI文案成片】。",
+          "type": "list_item",
+          "text_id": 262,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（4）点击右上角【新建】按钮，在文本框粘贴AI文案，选 择数字人/口播方式，最后在左侧点击【应用全部分镜】。",
+          "type": "list_item",
+          "text_id": 263,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（5）等待处理结果，即可预览样片。最后根据个人需求调 整内容与分镜，下载使用即可。",
+          "type": "list_item",
+          "text_id": 264,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.AI 云电脑使用 AI 应用中心的划词功能， 进行文章的扩写、 续写及缩写，使用步骤：",
+          "type": "list_item",
+          "text_id": 265,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）在AI应用中心界面，打开设置项。",
+          "type": "list_item",
+          "text_id": 266,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）打开应用划词开关。",
+          "type": "list_item",
+          "text_id": 267,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）扩写：长按鼠标左键，划选需要扩写、续写、缩写的 内容，松开鼠标后上方会出来AI划词功能，选择总结。",
+          "type": "list_item",
+          "text_id": 268,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 28,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "type": "picture",
+          "picture_id": 38
+        },
+        {
+          "text": "8.使用 AI 应用中心的划词功能，进行文章的快速总结及摘",
+          "type": "text",
+          "text_id": 269
+        },
+        {
+          "text": "要编写，使用步骤：",
+          "type": "list_item",
+          "text_id": 270,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 29,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）在AI应用中心界面，打开设置项。",
+          "type": "list_item",
+          "text_id": 271,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 29,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）打开应用划词开关。",
+          "type": "list_item",
+          "text_id": 272,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 29,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）长按鼠标左键，划选需要总结的内容，松开鼠标后上",
+          "type": "list_item",
+          "text_id": 273,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 29,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 89.99999815448882,
+        "t": 740.5300214744574,
+        "r": 505.1819896408997,
+        "b": 696.6600202022814,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 33,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 39
+        },
+        {
+          "text": "方会出来AI划词功能，选择总结。",
+          "type": "section_header",
+          "text_id": 274
+        },
+        {
+          "text": "9.由于 DeepSeekR1 当前仅支持文字信息处理，在 PPT 制作 等多模态应用场景，建议使用DeepSeek输出文字内容后， 结合KIMI 等多种平台工具实现。天翼云电脑在AI应用中心 中集成DeepSeek+多种平台应用，用户无需额外学习，即可 在一个入口完成复杂的多平台融合应用，使用步骤：",
+          "type": "list_item",
+          "text_id": 275,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）进入AI应用中心，点开AI协同板块，在'生活'菜 单中找到PPT生成助手卡片。",
+          "type": "list_item",
+          "text_id": 276,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）根据实际需要，通过多轮提问调整需要生成的内容。",
+          "type": "list_item",
+          "text_id": 277,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）等待DeepSeek 完成文字内容输出后，点击右下角的平 台跳转按钮一键跳转到KIMI界面，将文字内容粘贴到页 面后，完成PPT生成。",
+          "type": "list_item",
+          "text_id": 278,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "10.AI 应用中心覆盖办公、教育、金融、生活、创作等多领 域，提供以下典型场景应用,如PPT生成、Word写作（扩写/ 缩写/润色）、智能翻译、公文写作（模板化生成）、AI会 议助手（会议纪要转文字、方言转录、生成会议总结等）, 使用步骤：",
+          "type": "list_item",
+          "text_id": 279,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（1）在AI应用中心的菜单点击AI会议助手。",
+          "type": "list_item",
+          "text_id": 280,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（2）提供语音转录和音频文件转写进行会议总结。",
+          "type": "list_item",
+          "text_id": 281,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "（3）自动转录会议内容，实时录音转文字，可实现会议小",
+          "type": "list_item",
+          "text_id": 282,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 30,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.6366195678711,
+        "t": 793.5250053405762,
+        "r": 199.96401977539062,
+        "b": 764.2138366699219,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 34,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 40
+        },
+        {
+          "text": "结和总结， 并可一键生成会议总结。 可实时查看语音字幕。 （4）上传录音文件，可根据录音文件内容进行会议总结。",
+          "type": "text",
+          "text_id": 283
+        },
+        {
+          "text": "六、GPU 云主机",
+          "type": "section_header",
+          "text_id": 284
+        },
+        {
+          "type": "picture",
+          "picture_id": 41
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 285
+        },
+        {
+          "text": "1.GPU 云主机提供 CPU、内存、GPU 等计算资源，云硬盘、文 件存储、对象存储等存储资源，以及弹性IP、虚拟私有云等 网络资源，适用于AI推理和训练、专业图形图像处理、视 频编解码、科学计算等场景。",
+          "type": "text",
+          "text_id": 286
+        },
+        {
+          "text": "2.计算加速型GPU云主机采用GPU直通技术，满足AI推理、 微调训练、科学计算、视频转码、图像染等场景需求。",
+          "type": "text",
+          "text_id": 287
+        },
+        {
+          "text": "3.图形加速基础型GPU云主机采用GPU虚拟化技术，满足图 像渲染、小规模AI推理等场景需求。",
+          "type": "text",
+          "text_id": 288
+        },
+        {
+          "text": "4.GPU 云主机支持多种显卡配置， 如NVIDIA L20(48GB)、 A100",
+          "type": "text",
+          "text_id": 289
+        },
+        {
+          "text": "（40GB 显存）、A10（24GB 显存）等，具体显存容量取决于 所选显卡型号。同时支持单机多卡，计算性能翻倍。",
+          "type": "text",
+          "text_id": 290
+        },
+        {
+          "text": "5.在选择GPU 云主机或裸金属服务器用于DeepSeek场景时， 需综合考虑客户并发数大小、计算速度要求、模型参数量及 预算成本等关键因素。",
+          "type": "text",
+          "text_id": 291
+        },
+        {
+          "text": "6.天翼云GPU 云主机支持按需选择显卡数量，秒级计费，灵",
+          "type": "text",
+          "text_id": 292
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.696533203125,
+        "t": 793.5683822631836,
+        "r": 199.94778442382812,
+        "b": 764.1238784790039,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 35,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 42
+        },
+        {
+          "text": "活匹配客户需求。",
+          "type": "text",
+          "text_id": 293
+        },
+        {
+          "text": "7.天翼云GPU 云主机支持开箱即用，提供预装不同精度模型 及模型运行环境的镜像，分钟级部署，直接对话。",
+          "type": "list_item",
+          "text_id": 294,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 31,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "8.天翼云GPU 云主机支持平滑扩展，包括单机升配、多机弹 性伸缩。",
+          "type": "list_item",
+          "text_id": 295,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 31,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "9.天翼云GPU 云主机支持多种存储类型，包括云硬盘、文件 存储、对象存储。",
+          "type": "list_item",
+          "text_id": 296,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 31,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "10.GPU 云主机提供和标准弹性云主机一致的使用方式和管 理功能，GPU实例可以做到分钟级快速发放。",
+          "type": "text",
+          "text_id": 297
+        },
+        {
+          "text": "七、裸金属",
+          "type": "section_header",
+          "text_id": 298
+        },
+        {
+          "type": "picture",
+          "picture_id": 43
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 299
+        },
+        {
+          "text": "1.天翼云弹性裸金属为用户提供独享的云上物理机服务器。 具有卓越的计算、存储性能，满足核心应用对高性能及稳定 性的需求。同时，可实现与弹性云主机混合组网，为用户提 供灵活的业务部署方案。",
+          "type": "list_item",
+          "text_id": 300,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 32,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "2.裸金属在不同可用分区中部署（可用分区之间通过内网连 接），可用分区（Available Zone，AZ）是同一服务区内， 电力和网络互相隔离的物理区域，一个可用分区不受其他可 用分区故障的影响。一个地域内可以有多个可用分区，可用",
+          "type": "text",
+          "text_id": 301
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.7280502319336,
+        "t": 793.6093978881836,
+        "r": 200.03343200683594,
+        "b": 764.1698913574219,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 36,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 44
+        },
+        {
+          "text": "分区之间内网互通，不同可用分区之间物理隔离，既保障了 可用分区的独立性，又提供了低价、低延迟的网络连接。若 您需要确保服务的高可靠性，可以将其部署在两个可用分区。 一个可用分区发生故障后，同一地域内的其他可用分区不会 受到影响。",
+          "type": "text",
+          "text_id": 302
+        },
+        {
+          "text": "3.天翼云裸金属分为标准裸金属和弹性裸金属2种实例形态。 弹性裸金属通过智能网卡实现存储和网络的卸载，可实现支 持ceph 云盘挂载、多网卡、安全组等功能；标准裸金属使 用物理网卡，带本地磁盘，支持raid设置，比如raid0、1、 5、10 等，亦可支持对接虚拟网络VPC、绑定弹性IP、支持 iSCSI 云盘数据盘等。",
+          "type": "text",
+          "text_id": 303
+        },
+        {
+          "text": "4.裸金属目前支持的 NVIDIA GPU 类型有 8*H800(80G)、 8*A800(80G)、 8*A800 （40G） 、 8*L40S （48G） 、 8*A100 （40G） 。 其他NVIDIA GPU 的裸金属均为标准裸金属。",
+          "type": "text",
+          "text_id": 304
+        },
+        {
+          "text": "5.裸金属目前支持的昇腾 NPU 有，风冷 910B2*8、液冷 910B3*8，其中风冷对应单卡算力为313TFLOPS，液冷对应单 卡算力为376TFLOPS。",
+          "type": "text",
+          "text_id": 305
+        },
+        {
+          "text": "6.裸金属多节点间GPU 互联方式为，nvidia gpu 通过使用 IB 网络进行互相通信，昇腾npu使用roce网卡进行互相通 信。",
+          "type": "list_item",
+          "text_id": 306,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 33,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.天翼云标准裸金属不支持安全组，系统内使用防火墙进行",
+          "type": "text",
+          "text_id": 307
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.79969024658203,
+        "t": 793.594654083252,
+        "r": 199.91624450683594,
+        "b": 764.1878662109375,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 37,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 45
+        },
+        {
+          "text": "网络防护。建议使用云主机作为跳板级提供对外访问能力， 不建议直接在标准裸金属上直接绑定公网提供访问。",
+          "type": "text",
+          "text_id": 308
+        },
+        {
+          "text": "8.GPU 裸金属支持全栈 deepseek，在 GPU 裸金属上通常部署 使用70B和671B。",
+          "type": "text",
+          "text_id": 309
+        },
+        {
+          "text": "9.满血 671B 需要的最低机型配置选择如下：4台A100、4台 L40S、2 台 A800(80G)、4 台 A800（40G）、2 台 H800、4 台 910B。W8A8 量化模型需要 2 台 910B。",
+          "type": "text",
+          "text_id": 310
+        },
+        {
+          "text": "10.裸金属推荐部署方式为，使用Galaxy镜像进行集群化快",
+          "type": "text",
+          "text_id": 311
+        },
+        {
+          "text": "速 部 署 ， 其 他 nvidia gpu",
+          "type": "text",
+          "text_id": 312
+        },
+        {
+          "text": "管 理 节 点 使 用 ：",
+          "type": "text",
+          "text_id": 313
+        },
+        {
+          "text": "CentOS-7.9@GalaxyMaster-GPU ， 计 算 节 点 使 用 ：",
+          "type": "text",
+          "text_id": 314
+        },
+        {
+          "text": "CentOS-7.9@GalaxyCompute-GPU 。 昇 腾 NPU 管 理 节 点 ： CTyunOS-23.01.2@GalaxyMaster-NPU24.1.rc2.1 镜 像 计 算 节点：CTyunOS-23.01.2@GalaxyCompute-NPU24.1.rc2.1 镜 像。",
+          "type": "text",
+          "text_id": 315
+        },
+        {
+          "text": "八、息壤科研助手",
+          "type": "section_header",
+          "text_id": 316
+        },
+        {
+          "type": "picture",
+          "picture_id": 46
+        },
+        {
+          "text": "扫一扫，学习更多产品信息",
+          "type": "text",
+          "text_id": 317
+        },
+        {
+          "text": "1.息壤科研助手是一款适用于高校科研使用场景的一站式 科研实训平台，针对高校科研团队在日常科研场景中面临的 算力分散、算力短缺、科研软件不好找等核心痛点，实现可",
+          "type": "text",
+          "text_id": 318
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.69888305664062,
+        "t": 793.7172050476074,
+        "r": 200.01527404785156,
+        "b": 764.1401443481445,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 38,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 47
+        },
+        {
+          "text": "调度各种类型的计算资源，并针对仿真、流体计算、材料化 学、数学计算等科研场景搭载常用科研软件，支持一键部署、 随时随地、无需配置开箱即用。",
+          "type": "text",
+          "text_id": 319
+        },
+        {
+          "text": "2.息壤科研助手提供了开发机功能，只要有网络和浏览器就 可以使用，永远在线。提供JupyterLab 调试工具，并支持 主流框架。",
+          "type": "list_item",
+          "text_id": 320,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 34,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "3.为用户提供了预置镜像和多种资源规格。适配了多款高校 常用的科研软件。底层为Linux 的容器镜像，无法运行 windows 软件。息壤科研助手还提供了文件存储、共享数据 集等功能。",
+          "type": "list_item",
+          "text_id": 321,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 34,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "4.息壤科研助手提供了并行计算功能，一键部署和调度千核 超算资源，用户无需配置繁琐的并行框架。支持作业模板， 方便多次计算任务发布。支持IntelMPI、OpenMPI、Pytorch 等框架。",
+          "type": "list_item",
+          "text_id": 322,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 34,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "5.支持多级账户体系：支持创建学校、院系（项目）、教师 /学生3级账户，管理账户可对子账户进行权限管理。",
+          "type": "text",
+          "text_id": 323
+        },
+        {
+          "text": "6.息壤科研助手产品支持提供服务API接口，学校定制开发 应用界面,在定制应用中实现学校账户同步到息壤科研助手 平台。",
+          "type": "list_item",
+          "text_id": 324,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 35,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "7.通过'精装修'，统一纳管学校分散算力至天翼云息壤科 研助手平台，通过平台供多个学校/学院/课题组共享。",
+          "type": "list_item",
+          "text_id": 325,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 35,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.76741027832031,
+        "t": 793.5254783630371,
+        "r": 199.96160888671875,
+        "b": 764.1807327270508,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    },
+    {
+      "page": 39,
+      "content": [
+        {
+          "type": "picture",
+          "picture_id": 48
+        },
+        {
+          "text": "8.平台基于K8S实现N卡级别（1、2、4、8）的池化，高效 使用算力资源。提供NPU、DCU、GPU等多种异构算力资源， 提供主流的3060\\3080\\3090\\4070\\4090\\4090D\\A10\\A100\\ A800 算力资源。",
+          "type": "text",
+          "text_id": 326
+        },
+        {
+          "text": "9.支持交互式图形化界面开发调试工具、VNC远程桌面接入 到开发机中，可使用多种图形软件，定制化配置，自定义镜 像。也可以使用JupyterLab 和 Vscode 的 WebIDE 直接登录 到开发机中进行代码调测。",
+          "type": "list_item",
+          "text_id": 327,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 36,
+          "group_name": "list",
+          "group_label": "list"
+        },
+        {
+          "text": "10.付费模式支持按需计费、套餐包、包周期。",
+          "type": "list_item",
+          "text_id": 328,
+          "enumerated": false,
+          "marker": "",
+          "group_id": 36,
+          "group_name": "list",
+          "group_label": "list"
+        }
+      ],
+      "page_dimensions": {
+        "l": 96.87522888183594,
+        "t": 793.6161575317383,
+        "r": 199.8547821044922,
+        "b": 764.2521820068359,
+        "coord_origin": "BOTTOMLEFT"
+      }
+    }
+  ],
+  "tables": [],
+  "pictures": [
+    {
+      "picture_id": 0,
+      "page": 1,
+      "bbox": [
+        207.43960571289062,
+        612.9082336425781,
+        391.4291076660156,
+        559.5692749023438
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由红色和白色组成。标志的左侧是一个红色的云朵图案，云朵内有一个白色的箭头向上指，象征着数据的上传或流动。右侧是中文“天翼云”三个黑色汉字，字体简洁大方，传达出一种科技感和专业性。在“天翼云”的下方，用英文写着“State Cloud”，与上方的中文形成对照，进一步强调了品牌的国际化和专业化。整体颜色搭配和谐，红色和白色的对比使得标志在视觉上非常突出，易于识别和记忆。"
+    },
+    {
+      "picture_id": 1,
+      "page": 1,
+      "bbox": [
+        520.2489013671875,
+        841.5731055736542,
+        556.0579223632812,
+        777.4194564819336
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个简洁的红色书签设计。书签的形状是一个矩形，顶部有一个向下的三角形，形成一个独特的角度。整个书签的颜色是均匀的深红色，没有其他颜色或图案的点缀，给人一种干净、纯粹的感觉。三角形的设计不仅增加了视觉上的层次感，还使得书签在使用时能够更好地固定书页。整体来看，这个书签设计简洁而不失美观，适合用于标记书籍的重要页面。"
+    },
+    {
+      "picture_id": 2,
+      "page": 2,
+      "bbox": [
+        96.72447204589844,
+        793.5444412231445,
+        199.96644592285156,
+        764.3029556274414
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 3,
+      "page": 2,
+      "bbox": [
+        106.30424499511719,
+        677.7318115234375,
+        179.88827514648438,
+        605.3349456787109
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其背景为白色，二维码本身由黑色的方块组成，排列成特定的图案。二维码的设计简洁明了，易于识别和扫描。"
+    },
+    {
+      "picture_id": 4,
+      "page": 3,
+      "bbox": [
+        96.70764923095703,
+        793.5574684143066,
+        199.95632934570312,
+        764.2135620117188
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 5,
+      "page": 4,
+      "bbox": [
+        96.73331451416016,
+        793.5379791259766,
+        199.9390106201172,
+        764.1745529174805
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 6,
+      "page": 5,
+      "bbox": [
+        96.79972839355469,
+        793.5300712585449,
+        199.95941162109375,
+        764.2283096313477
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    },
+    {
+      "picture_id": 7,
+      "page": 6,
+      "bbox": [
+        96.71297454833984,
+        793.6470680236816,
+        199.98141479492188,
+        764.2357559204102
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 8,
+      "page": 7,
+      "bbox": [
+        96.6654052734375,
+        793.5138359069824,
+        199.98971557617188,
+        764.2608184814453
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 9,
+      "page": 8,
+      "bbox": [
+        96.6609878540039,
+        793.5923156738281,
+        199.99642944335938,
+        764.1309814453125
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由一个红色的云朵图案和中文及英文文字组成。总结：标志传达了“天翼云”的品牌信息。详细描述：1. 云朵图案：图片的左上角是一个白色的云朵图案，云朵的设计简洁，线条流畅，给人一种轻盈和科技感。2. 中文文字：“天翼云”三个字位于云朵图案的右侧，字体为白色，采用了简体中文，字体风格现代且易于辨认。3. 英文文字：“State Cloud”位于中文文字下方，同样采用白色字体，英文部分使用了小写字母，与上方的中文形成对比，增加了视觉上的层次感。4. 颜色搭配：整个标志以红色、白色为主色调，红色象征着热情、活力和信任，白色则传递出纯净和专业的感觉，两种颜色的结合使得标志看起来既现代又不失稳重。总体来看，这个标志通过简洁的设计元素和鲜明的颜色对比，有效地传达了“天翼云”的品牌形象。"
+    },
+    {
+      "picture_id": 10,
+      "page": 9,
+      "bbox": [
+        96.69561767578125,
+        793.5520286560059,
+        199.97744750976562,
+        764.2534713745117
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 11,
+      "page": 10,
+      "bbox": [
+        96.71858978271484,
+        793.5763168334961,
+        199.96270751953125,
+        764.2308731079102
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 12,
+      "page": 11,
+      "bbox": [
+        96.80182647705078,
+        793.4677543640137,
+        199.9410858154297,
+        764.3829345703125
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    },
+    {
+      "picture_id": 13,
+      "page": 12,
+      "bbox": [
+        96.73095703125,
+        793.6742515563965,
+        199.94717407226562,
+        764.2580947875977
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。红色的云朵图案象征着云计算的概念，云朵上方有白色的中文字符“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌的专业性和技术感。"
+    },
+    {
+      "picture_id": 14,
+      "page": 13,
+      "bbox": [
+        96.68779754638672,
+        793.5359191894531,
+        200.00453186035156,
+        764.3152313232422
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 15,
+      "page": 14,
+      "bbox": [
+        96.6474380493164,
+        793.561767578125,
+        199.918212890625,
+        764.1966400146484
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 16,
+      "page": 15,
+      "bbox": [
+        96.69486999511719,
+        793.6209526062012,
+        199.87644958496094,
+        764.312858581543
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 17,
+      "page": 16,
+      "bbox": [
+        96.77572631835938,
+        793.5362815856934,
+        199.99310302734375,
+        764.2601776123047
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    },
+    {
+      "picture_id": 18,
+      "page": 17,
+      "bbox": [
+        96.6766586303711,
+        793.6272888183594,
+        199.87037658691406,
+        764.3117904663086
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 19,
+      "page": 17,
+      "bbox": [
+        107.12100219726562,
+        678.2375946044922,
+        180.3863067626953,
+        605.1153259277344
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其背景为白色，二维码由黑色的方块组成，排列成特定的图案。二维码的设计简洁明了，易于识别和扫描。"
+    },
+    {
+      "picture_id": 20,
+      "page": 18,
+      "bbox": [
+        96.6692886352539,
+        793.6038856506348,
+        199.977783203125,
+        764.1641387939453
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 21,
+      "page": 18,
+      "bbox": [
+        106.98927307128906,
+        394.26031494140625,
+        174.41635131835938,
+        327.371337890625
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其设计简洁明了，主要由黑色的正方形网格构成，每个小方块内填充有深浅不一的灰色图案，形成一种视觉上的对比效果。二维码位于图片的中心位置，占据了大部分画面空间，整体呈现出黑白分明的视觉风格。"
+    },
+    {
+      "picture_id": 22,
+      "page": 19,
+      "bbox": [
+        96.71310424804688,
+        793.6616897583008,
+        199.91009521484375,
+        764.1587829589844
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。红色的云朵图案象征着云计算的概念，云朵上方有白色的中文字符“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌的专业性和技术感。"
+    },
+    {
+      "picture_id": 23,
+      "page": 19,
+      "bbox": [
+        107.14298248291016,
+        208.76116943359375,
+        176.25967407226562,
+        139.43231201171875
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其设计简洁，主要由黑色和白色构成。二维码的结构清晰，由多个小方块组成，每个小方块内部填充了不同的图案或颜色变化，形成了复杂的几何图形。整体上，二维码呈现出一种现代感和科技感，适合用于信息的快速传递和识别。"
+    },
+    {
+      "picture_id": 24,
+      "page": 20,
+      "bbox": [
+        96.72785186767578,
+        793.5350074768066,
+        199.92010498046875,
+        764.1677932739258
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 25,
+      "page": 21,
+      "bbox": [
+        96.64356994628906,
+        793.588249206543,
+        200.0037078857422,
+        764.2397079467773
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 26,
+      "page": 21,
+      "bbox": [
+        106.83260345458984,
+        705.8999633789062,
+        174.02003479003906,
+        639.1030578613281
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其背景为白色，二维码本身由黑色的方块组成，排列成特定的图案。二维码的设计简洁明了，易于识别和扫描。"
+    },
+    {
+      "picture_id": 27,
+      "page": 22,
+      "bbox": [
+        96.58425903320312,
+        793.606071472168,
+        199.95387268066406,
+        764.1956558227539
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 28,
+      "page": 23,
+      "bbox": [
+        96.64005279541016,
+        793.5909767150879,
+        199.8872833251953,
+        764.1426849365234
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由一个红色的云朵图案和中文及英文文字组成。总结：标志传达了“天翼云”的品牌信息。详细描述：1. 云朵图案：图片的左上角是一个白色的云朵图案，云朵的设计简洁，线条流畅，给人一种轻盈和科技感。2. 中文文字：“天翼云”三个字位于云朵图案的右侧，字体为白色，采用了简体中文，字体风格现代且易于辨认。3. 英文文字：“State Cloud”位于中文文字下方，同样采用白色字体，英文部分使用了小写字母，与上方的中文形成对比，增加了视觉上的层次感。4. 颜色搭配：整个标志以红色、白色为主色调，红色象征着热情、活力和信任，白色则传递出纯净和专业的感觉，两者结合突显了品牌的现代感和可靠性。总体来看，这个标志通过简洁的设计元素和鲜明的颜色对比，有效地传达了“天翼云”的品牌形象。"
+    },
+    {
+      "picture_id": 29,
+      "page": 24,
+      "bbox": [
+        96.68084716796875,
+        793.5559616088867,
+        199.84756469726562,
+        764.2276153564453
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 30,
+      "page": 25,
+      "bbox": [
+        96.65572357177734,
+        793.6122436523438,
+        199.81903076171875,
+        764.1736526489258
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 31,
+      "page": 26,
+      "bbox": [
+        96.66297149658203,
+        793.6268920898438,
+        199.97850036621094,
+        764.2191543579102
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 32,
+      "page": 27,
+      "bbox": [
+        96.71688079833984,
+        793.5698623657227,
+        199.96563720703125,
+        764.235969543457
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，红色的文字则突显了品牌的独特性和专业性。"
+    },
+    {
+      "picture_id": 33,
+      "page": 28,
+      "bbox": [
+        96.6551284790039,
+        793.6333808898926,
+        199.95413208007812,
+        764.0982513427734
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由一个红色的云朵图案和中文及英文文字组成。总结：标志传达了“天翼云”的品牌信息。详细描述：1. 云朵图案：图片的左上角是一个白色的云朵图案，云朵的设计简洁，线条流畅，给人一种轻盈和科技感。2. 中文文字：“天翼云”三个字位于云朵图案的右侧，字体为白色，采用了简体中文，字体风格现代且易于辨认。3. 英文文字：“State Cloud”位于中文文字下方，采用小写字母书写，颜色为灰色，与上方的白色文字形成对比，增加了视觉层次感。4. 颜色搭配：整个标志使用了红色、白色和灰色三种颜色，红色的云朵图案显得非常醒目，而白色的中文和灰色的英文则起到了辅助说明的作用，使得标志整体看起来既专业又不失亲和力。总体来说，这个标志通过简洁的设计元素和清晰的文字布局，有效地传达了“天翼云”的品牌形象。"
+    },
+    {
+      "picture_id": 34,
+      "page": 28,
+      "bbox": [
+        107.0254135131836,
+        331.4170227050781,
+        173.31201171875,
+        265.6453857421875
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其设计简洁明了，主要由黑色的正方形网格构成，每个小方块内填充有深浅不一的灰色图案，形成一种视觉上的纹理感。二维码位于图片的中心位置，占据了大部分画面空间，显示出清晰的黑白对比，易于识别和扫描。"
+    },
+    {
+      "picture_id": 35,
+      "page": 29,
+      "bbox": [
+        96.62071990966797,
+        793.5648307800293,
+        199.8922119140625,
+        764.1954956054688
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 36,
+      "page": 30,
+      "bbox": [
+        96.64359283447266,
+        793.6018753051758,
+        200.02481079101562,
+        764.13623046875
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由一个红色的云朵图案和中文及英文文字组成。总结：标志传达了“天翼云”的品牌信息。详细描述：1. 云朵图案：图片的左上角是一个白色的云朵图案，云朵的设计简洁，线条流畅，给人一种轻盈和科技感。2. 中文文字：“天翼云”三个字位于云朵图案的右侧，字体为白色，采用了简体中文，字体风格现代且易于辨认。3. 英文文字：“State Cloud”位于中文文字下方，同样采用白色字体，英文部分使用了小写字母，与上方的中文形成对比，增加了视觉上的层次感。4. 颜色搭配：整个标志以红色、白色为主色调，红色象征着热情、活力和信任，白色则传递出纯净和专业的感觉，两种颜色的结合使得标志看起来既现代又不失稳重。总体来说，这个标志通过简洁的设计和鲜明的颜色对比，有效地传达了“天翼云”的品牌形象，给人留下深刻的印象。"
+    },
+    {
+      "picture_id": 37,
+      "page": 31,
+      "bbox": [
+        96.72956848144531,
+        793.6518783569336,
+        199.9614715576172,
+        764.0681610107422
+      ],
+      "children": [],
+      "describe": "这张图片展示的是“天翼云”和“State Cloud”的标志。红色的圆角矩形内，左侧是一个白色的云朵图案，右侧是黑色的中文“天翼云”三个字，下方是英文“State Cloud”。整体设计简洁明了，红色和白色形成了鲜明的对比，突出了品牌标识的视觉冲击力。"
+    },
+    {
+      "picture_id": 38,
+      "page": 32,
+      "bbox": [
+        96.58243560791016,
+        793.6631393432617,
+        199.96893310546875,
+        764.1498107910156
+      ],
+      "children": [],
+      "describe": "这张图片展示的是“天翼云”和“State Cloud”的标志。红色的圆角矩形内，左侧是一个白色的云朵图案，右侧是黑色的中文“天翼云”三个字，下方是英文“State Cloud”。整体设计简洁明了，红色和白色形成了鲜明的对比，突出了品牌标识的视觉冲击力。"
+    },
+    {
+      "picture_id": 39,
+      "page": 33,
+      "bbox": [
+        96.6366195678711,
+        793.5250053405762,
+        199.96401977539062,
+        764.2138366699219
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 40,
+      "page": 34,
+      "bbox": [
+        96.696533203125,
+        793.5683822631836,
+        199.94778442382812,
+        764.1238784790039
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个标志，整体设计简洁明了，主要由一个红色的云朵图案和中文及英文文字组成。总结：标志传达了“天翼云”的品牌信息。详细描述：1. 云朵图案：图片的左上角是一个白色的云朵图案，云朵的设计简洁，线条流畅，给人一种轻盈和科技感。2. 中文文字：“天翼云”三个字位于云朵图案的右侧，字体为白色，采用了简体中文，字体风格现代且易于辨认。3. 英文文字：“State Cloud”位于中文文字下方，采用小写字母书写，颜色为灰色，与上方的白色文字形成对比，增加了视觉层次感。4. 颜色搭配：整个标志使用了红色、白色和灰色三种颜色，红色的云朵图案显得非常醒目，白色的文字清晰易读，灰色的英文文字则起到了辅助作用，使得整体设计既统一又不失细节。总体来看，这个标志通过简洁的图形和文字组合，有效地传达了“天翼云”的品牌形象，给人以专业、可靠的感觉。"
+    },
+    {
+      "picture_id": 41,
+      "page": 34,
+      "bbox": [
+        107.5146255493164,
+        632.2110595703125,
+        187.7194061279297,
+        553.2948913574219
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其背景为白色，二维码本身由黑色的方块组成，排列成特定的图案。二维码的设计简洁明了，易于识别和扫描。"
+    },
+    {
+      "picture_id": 42,
+      "page": 35,
+      "bbox": [
+        96.7280502319336,
+        793.6093978881836,
+        200.03343200683594,
+        764.1698913574219
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是红色的汉字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，突出了品牌名称和产品特性。"
+    },
+    {
+      "picture_id": 43,
+      "page": 35,
+      "bbox": [
+        107.36383819580078,
+        424.62200927734375,
+        188.82028198242188,
+        343.9313659667969
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其设计简洁明了，主要由黑色的方块和白色背景构成。二维码位于图片的中心位置，占据了大部分画面空间，显示出清晰的层次感和对比度。二维码的设计遵循了标准的二维码格式，旨在通过扫描获取更多信息或访问特定网站。整体来看，这张图片传达了一种现代科技感，适合用于各种需要快速传递信息的场合。"
+    },
+    {
+      "picture_id": 44,
+      "page": 36,
+      "bbox": [
+        96.79969024658203,
+        793.594654083252,
+        199.91624450683594,
+        764.1878662109375
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    },
+    {
+      "picture_id": 45,
+      "page": 37,
+      "bbox": [
+        96.69888305664062,
+        793.7172050476074,
+        200.01527404785156,
+        764.1401443481445
+      ],
+      "children": [],
+      "describe": "这张图片展示的是“天翼云”和“State Cloud”的标志。红色的圆角矩形内，左侧是一个白色的云朵图案，右侧是黑色的中文“天翼云”三个字，下方是英文“State Cloud”。整体设计简洁明了，红色和白色形成了鲜明的对比，突出了品牌标识的视觉冲击力。"
+    },
+    {
+      "picture_id": 46,
+      "page": 37,
+      "bbox": [
+        107.25528717041016,
+        273.0992431640625,
+        181.7139129638672,
+        199.5460205078125
+      ],
+      "children": [],
+      "describe": "这张图片展示了一个二维码，其背景为白色，二维码本身由黑色的方块组成，排列成特定的图案。二维码的设计简洁明了，易于识别和扫描。"
+    },
+    {
+      "picture_id": 47,
+      "page": 38,
+      "bbox": [
+        96.76741027832031,
+        793.5254783630371,
+        199.96160888671875,
+        764.1807327270508
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    },
+    {
+      "picture_id": 48,
+      "page": 39,
+      "bbox": [
+        96.87522888183594,
+        793.6161575317383,
+        199.8547821044922,
+        764.2521820068359
+      ],
+      "children": [],
+      "describe": "这张图片展示了“天翼云”和“State Cloud”的标志。标志的左侧是一个白色的云朵图案，右侧是黑色的中文文字“天翼云”，下方是英文“State Cloud”。整体设计简洁明了，云朵图案象征着云计算的概念，而文字则清晰地传达了品牌名称。"
+    }
+  ]
+}
